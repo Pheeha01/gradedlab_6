@@ -1,0 +1,10 @@
+darren, darren1234#, 9902015123086
+darren, darren1234#, 99020151230
+SnackPlug, darren1234#, 990201512308
+SnackPlug, darren1234#, 9902015123
+SnackPlug, darren1234#, 123456789999
+SnackPlug, darren1234#, 123-456-789-999
+SnackPlug, darren12, 123-456
+Tshegofatso, 123456789012, Password1!
+Tshegofatso, Password1!, 990201512308
+Success: tshegofatso, T$he9of@t$, 990201512308
